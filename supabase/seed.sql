@@ -1,0 +1,18 @@
+-- Optional seed for local testing (run after migration, as an authenticated user).
+-- Replace :user_id with your auth.users id from the Supabase dashboard.
+
+-- insert into public.notes (
+--   user_id, title, content, tags, category, shared, share_id,
+--   ai_summary, action_items, ai_generated
+-- ) values (
+--   ':user_id',
+--   'Welcome to Peblo Notes',
+--   'Your notes are stored securely in Supabase with row-level security.',
+--   array['welcome', 'peblo'],
+--   'Personal',
+--   true,
+--   'pub_demo_001',
+--   'A welcome note explaining Supabase-backed storage.',
+--   '["Explore the dashboard", "Create your first note"]'::jsonb,
+--   true
+-- );
